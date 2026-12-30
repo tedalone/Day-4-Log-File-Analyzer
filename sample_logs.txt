@@ -1,0 +1,15 @@
+2026-12-29 08:00:01 INFO systemd: Started OpenSSH server
+2026-12-29 08:02:14 INFO sshd: Accepted password for abel from 192.168.1.20 port 50514 ssh2
+2026-12-29 08:05:40 WARNING sshd: Failed password for root from 203.0.113.45 port 41122 ssh2
+2026-12-29 08:05:43 WARNING sshd: Failed password for root from 203.0.113.45 port 41124 ssh2
+2026-12-29 08:05:47 WARNING sshd: Failed password for invalid user admin from 203.0.113.45 port 41130 ssh2
+2026-12-29 08:05:52 WARNING sshd: Failed password for invalid user test from 203.0.113.45 port 41133 ssh2
+2026-12-29 08:05:58 WARNING sshd: Failed password for root from 203.0.113.45 port 41140 ssh2
+2026-12-29 08:11:09 ERROR nginx: Upstream timeout while serving client 198.51.100.7
+2026-12-29 08:14:30 WARNING sshd: Failed password for hana from 192.168.1.35 port 50211 ssh2
+2026-12-29 08:14:41 INFO sshd: Accepted password for hana from 192.168.1.35 port 50213 ssh2
+2026-12-29 08:20:03 WARNING sshd: Failed password for invalid user oracle from 198.51.100.23 port 60001 ssh2
+2026-12-29 08:20:09 WARNING sshd: Failed password for invalid user postgres from 198.51.100.23 port 60007 ssh2
+2026-12-29 08:20:15 WARNING sshd: Failed password for invalid user backup from 198.51.100.23 port 60012 ssh2
+2026-12-29 08:33:00 ERROR kernel: Disk usage above 95 percent on /var
+2026-12-29 08:40:12 INFO cron: Daily backup job completed
